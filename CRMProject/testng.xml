@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="demoTestNg.demo3"/>
+      <class name="demoTestNg.demo4"/>
+      <class name="demoTestNg.demo1"/>
+      <class name="demoTestNg.demo2"/>
+      <class name="demoTestNg.demo5"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

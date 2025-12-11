@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[DB Connection]]>
+    </line>
+    <line>
+      <![CDATA[used for parallel execution]]>
+    </line>
+    <line>
+      <![CDATA[excution started]]>
+    </line>
+    <line>
+      <![CDATA[excution completed Successfully]]>
+    </line>
+    <line>
+      <![CDATA[excution started]]>
+    </line>
+    <line>
+      <![CDATA[excution completed Successfully]]>
+    </line>
+    <line>
+      <![CDATA[excution started]]>
+    </line>
+    <line>
+      <![CDATA[excution completed Successfully]]>
+    </line>
+    <line>
+      <![CDATA[used for parallel execution]]>
+    </line>
+    <line>
+      <![CDATA[closing DB Connection]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-10T20:13:04 IST" name="Default suite" finished-at="2025-12-10T20:13:34 IST" duration-ms="29702">
+    <groups>
+      <group name="smoke">
+        <method signature="CampaignTest.createCampaignWithExpectedDateTest()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" name="createCampaignWithExpectedDateTest" class="campaign.CampaignTest"/>
+        <method signature="CampaignTest.createCampaignWithManadatoryDetailsTest()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" name="createCampaignWithManadatoryDetailsTest" class="campaign.CampaignTest"/>
+        <method signature="CampaignTest.createCampaignWithStatusTest()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" name="createCampaignWithStatusTest" class="campaign.CampaignTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-12-10T20:13:04 IST" name="Default test" finished-at="2025-12-10T20:13:34 IST" duration-ms="29702">
+      <class name="campaign.CampaignTest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" started-at="2025-12-10T20:13:04 IST" name="beforeSuite" finished-at="2025-12-10T20:13:04 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[DB Connection]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" started-at="2025-12-10T20:13:04 IST" name="beforeTest" finished-at="2025-12-10T20:13:04 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[used for parallel execution]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" started-at="2025-12-10T20:13:04 IST" name="beforeClass" finished-at="2025-12-10T20:13:07 IST" duration-ms="2468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" started-at="2025-12-10T20:13:07 IST" name="beforeMethod" finished-at="2025-12-10T20:13:12 IST" duration-ms="5690" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="createCampaignWithExpectedDateTest()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" started-at="2025-12-10T20:13:12 IST" name="createCampaignWithExpectedDateTest" finished-at="2025-12-10T20:13:17 IST" duration-ms="4780" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[excution started]]>
+            </line>
+            <line>
+              <![CDATA[excution completed Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCampaignWithExpectedDateTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" started-at="2025-12-10T20:13:17 IST" name="afterMethod" finished-at="2025-12-10T20:13:17 IST" duration-ms="236" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" started-at="2025-12-10T20:13:17 IST" name="beforeMethod" finished-at="2025-12-10T20:13:21 IST" duration-ms="4036" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="createCampaignWithManadatoryDetailsTest()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" started-at="2025-12-10T20:13:21 IST" name="createCampaignWithManadatoryDetailsTest" finished-at="2025-12-10T20:13:24 IST" duration-ms="2211" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[excution started]]>
+            </line>
+            <line>
+              <![CDATA[excution completed Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCampaignWithManadatoryDetailsTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" started-at="2025-12-10T20:13:24 IST" name="afterMethod" finished-at="2025-12-10T20:13:24 IST" duration-ms="159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" started-at="2025-12-10T20:13:24 IST" name="beforeMethod" finished-at="2025-12-10T20:13:30 IST" duration-ms="6580" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="createCampaignWithStatusTest()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" started-at="2025-12-10T20:13:30 IST" name="createCampaignWithStatusTest" finished-at="2025-12-10T20:13:33 IST" duration-ms="2807" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[excution started]]>
+            </line>
+            <line>
+              <![CDATA[excution completed Successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCampaignWithStatusTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" started-at="2025-12-10T20:13:33 IST" name="afterMethod" finished-at="2025-12-10T20:13:33 IST" duration-ms="212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" started-at="2025-12-10T20:13:33 IST" name="afterClass" finished-at="2025-12-10T20:13:34 IST" duration-ms="400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" started-at="2025-12-10T20:13:34 IST" name="afterTest" finished-at="2025-12-10T20:13:34 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[used for parallel execution]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:campaign.CampaignTest@2a5c8d3f]" started-at="2025-12-10T20:13:34 IST" name="afterSuite" finished-at="2025-12-10T20:13:34 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[closing DB Connection]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- campaign.CampaignTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
